@@ -5,11 +5,11 @@
     "projects": {
       "adk": {
         "created": "2026-09-16",
-        "pushed": "2026-10-27",
-        "commits": 239,
-        "merged": 68,
+        "pushed": "2026-11-16",
+        "commits": 248,
+        "merged": 73,
         "closed": 73,
-        "bytes": 1508243
+        "bytes": 1516679
       },
       "benchmark": {
         "created": "2026-10-07",
@@ -21,11 +21,11 @@
       },
       "planner": {
         "created": "2026-10-09",
-        "pushed": "2026-10-29",
-        "commits": 163,
-        "merged": 88,
-        "closed": 56,
-        "bytes": 2662046
+        "pushed": "2026-12-10",
+        "commits": 166,
+        "merged": 91,
+        "closed": 58,
+        "bytes": 2839022
       },
       "whitenoise": {
         "created": "2026-08-31",
@@ -37,9 +37,9 @@
       },
       "homelab": {
         "created": "2026-09-30",
-        "pushed": "2026-10-28",
-        "commits": 109,
-        "merged": 25,
+        "pushed": "2026-12-10",
+        "commits": 111,
+        "merged": 27,
         "closed": 8,
         "bytes": 457369
       },
@@ -151,12 +151,12 @@
     "stats": {
       "values": [
         "18",
-        "1,556",
-        "505",
-        "950",
+        "1,708",
+        "540",
+        "969",
         "21"
       ],
-      "rankTop": 39,
+      "rankTop": 38,
       "icons": [
         "M8 .25a.75.75 0 0 1 .673.418l1.882 3.815 4.21.612a.75.75 0 0 1 .416 1.279l-3.046 2.97.719 4.192a.751.751 0 0 1-1.088.791L8 12.347l-3.766 1.98a.75.75 0 0 1-1.088-.79l.72-4.194L.818 6.374a.75.75 0 0 1 .416-1.28l4.21-.611L7.327.668A.75.75 0 0 1 8 .25Z",
         "M11.93 8.5a4.002 4.002 0 0 1-7.86 0H.75a.75.75 0 0 1 0-1.5h3.32a4.002 4.002 0 0 1 7.86 0h3.32a.75.75 0 0 1 0 1.5Zm-1.43-.75a2.5 2.5 0 1 0-5 0 2.5 2.5 0 0 0 5 0Z",
@@ -169,47 +169,47 @@
       {
         "name": "Python",
         "color": "#3572A5",
-        "percent": 62.18339855983383
+        "percent": 64.60982139946431
       },
       {
         "name": "TypeScript",
         "color": "#3178c6",
-        "percent": 24.580950697841335
+        "percent": 23.539611346911457
       },
       {
         "name": "JavaScript",
         "color": "#f1e05a",
-        "percent": 5.18324306535202
+        "percent": 4.6253802286401156
       },
       {
         "name": "Svelte",
         "color": "#ff3e00",
-        "percent": 2.9074866117585882
+        "percent": 2.6340042706905633
       },
       {
         "name": "HTML",
         "color": "#e34c26",
-        "percent": 2.741469712193661
+        "percent": 2.4464104122300276
       },
       {
         "name": "PHP",
         "color": "#4F5D95",
-        "percent": 2.4034513530205586
+        "percent": 2.1447723420635345
       }
     ],
     "streak": {
-      "total": 3394,
+      "total": 3624,
       "firstContribution": "2013-06",
-      "current": 0,
-      "currentStart": "2026-11-05",
-      "currentEnd": "2026-11-05",
+      "current": 4,
+      "currentStart": "2026-12-07",
+      "currentEnd": "2026-12-10",
       "longest": 39,
       "longestStart": "2026-09-21",
       "longestEnd": "2026-10-29"
     },
     "duolingo": {
-      "xp": 18042,
-      "streak": 145,
+      "xp": 19362,
+      "streak": 169,
       "streakStart": "2026-06-07",
       "since": "2024-01"
     }
