@@ -2,9 +2,9 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/fr/dark/banner.svg?v=79f9b4fa4a">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/fr/light/banner.svg?v=79f9b4fa4a">
-    <img src="./assets/fr/dark/banner.svg?v=79f9b4fa4a" alt="Florian B. : automatisation, infrastructure, IA appliquée. Nantes, France." width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/fr/dark/banner.svg?v=ab9a3410cd">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/fr/light/banner.svg?v=ab9a3410cd">
+    <img src="./assets/fr/dark/banner.svg?v=ab9a3410cd" alt="Florian B. : automatisation, infrastructure, IA appliquée. Nantes, France." width="100%">
   </picture>
 </p>
 
@@ -26,54 +26,54 @@ Automatisation, infrastructure, IA appliquée au développement : j'aime ce qui 
 
 <p align="center">
   <a href="https://github.com/Florian-85/learning-streak-card"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/fr/dark/card-streakcard.svg?v=79f9b4fa4a">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/fr/light/card-streakcard.svg?v=79f9b4fa4a">
-    <img src="./assets/fr/dark/card-streakcard.svg?v=79f9b4fa4a" alt="Learning Streak Card" width="49%">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/fr/dark/card-streakcard.svg?v=ab9a3410cd">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/fr/light/card-streakcard.svg?v=ab9a3410cd">
+    <img src="./assets/fr/dark/card-streakcard.svg?v=ab9a3410cd" alt="Learning Streak Card" width="49%">
   </picture></a>
   <a href="https://github.com/Florian-85/daily-banner"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/fr/dark/card-dailybanner.svg?v=79f9b4fa4a">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/fr/light/card-dailybanner.svg?v=79f9b4fa4a">
-    <img src="./assets/fr/dark/card-dailybanner.svg?v=79f9b4fa4a" alt="Daily Banner" width="49%">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/fr/dark/card-dailybanner.svg?v=ab9a3410cd">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/fr/light/card-dailybanner.svg?v=ab9a3410cd">
+    <img src="./assets/fr/dark/card-dailybanner.svg?v=ab9a3410cd" alt="Daily Banner" width="49%">
   </picture></a>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/fr/dark/card-adk.svg?v=79f9b4fa4a">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/fr/light/card-adk.svg?v=79f9b4fa4a">
-    <img src="./assets/fr/dark/card-adk.svg?v=79f9b4fa4a" alt="AI Development Kit" width="49%">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/fr/dark/card-adk.svg?v=ab9a3410cd">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/fr/light/card-adk.svg?v=ab9a3410cd">
+    <img src="./assets/fr/dark/card-adk.svg?v=ab9a3410cd" alt="AI Development Kit" width="49%">
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/fr/dark/card-chiaf.svg?v=79f9b4fa4a">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/fr/light/card-chiaf.svg?v=79f9b4fa4a">
-    <img src="./assets/fr/dark/card-chiaf.svg?v=79f9b4fa4a" alt="Chiaf" width="49%">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/fr/dark/card-chiaf.svg?v=ab9a3410cd">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/fr/light/card-chiaf.svg?v=ab9a3410cd">
+    <img src="./assets/fr/dark/card-chiaf.svg?v=ab9a3410cd" alt="Chiaf" width="49%">
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/fr/dark/card-benchmark.svg?v=79f9b4fa4a">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/fr/light/card-benchmark.svg?v=79f9b4fa4a">
-    <img src="./assets/fr/dark/card-benchmark.svg?v=79f9b4fa4a" alt="Benchmark AI" width="49%">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/fr/dark/card-benchmark.svg?v=ab9a3410cd">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/fr/light/card-benchmark.svg?v=ab9a3410cd">
+    <img src="./assets/fr/dark/card-benchmark.svg?v=ab9a3410cd" alt="Benchmark AI" width="49%">
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/fr/dark/card-reponavis.svg?v=79f9b4fa4a">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/fr/light/card-reponavis.svg?v=79f9b4fa4a">
-    <img src="./assets/fr/dark/card-reponavis.svg?v=79f9b4fa4a" alt="RepoNavis" width="49%">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/fr/dark/card-reponavis.svg?v=ab9a3410cd">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/fr/light/card-reponavis.svg?v=ab9a3410cd">
+    <img src="./assets/fr/dark/card-reponavis.svg?v=ab9a3410cd" alt="RepoNavis" width="49%">
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/fr/dark/card-whitenoise.svg?v=79f9b4fa4a">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/fr/light/card-whitenoise.svg?v=79f9b4fa4a">
-    <img src="./assets/fr/dark/card-whitenoise.svg?v=79f9b4fa4a" alt="White Noise" width="49%">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/fr/dark/card-whitenoise.svg?v=ab9a3410cd">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/fr/light/card-whitenoise.svg?v=ab9a3410cd">
+    <img src="./assets/fr/dark/card-whitenoise.svg?v=ab9a3410cd" alt="White Noise" width="49%">
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/fr/dark/card-fakegame.svg?v=79f9b4fa4a">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/fr/light/card-fakegame.svg?v=79f9b4fa4a">
-    <img src="./assets/fr/dark/card-fakegame.svg?v=79f9b4fa4a" alt="Fake Game" width="49%">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/fr/dark/card-fakegame.svg?v=ab9a3410cd">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/fr/light/card-fakegame.svg?v=ab9a3410cd">
+    <img src="./assets/fr/dark/card-fakegame.svg?v=ab9a3410cd" alt="Fake Game" width="49%">
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/fr/dark/card-homelab.svg?v=79f9b4fa4a">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/fr/light/card-homelab.svg?v=79f9b4fa4a">
-    <img src="./assets/fr/dark/card-homelab.svg?v=79f9b4fa4a" alt="Homelab" width="49%">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/fr/dark/card-homelab.svg?v=ab9a3410cd">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/fr/light/card-homelab.svg?v=ab9a3410cd">
+    <img src="./assets/fr/dark/card-homelab.svg?v=ab9a3410cd" alt="Homelab" width="49%">
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/fr/dark/card-idea.svg?v=79f9b4fa4a">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/fr/light/card-idea.svg?v=79f9b4fa4a">
-    <img src="./assets/fr/dark/card-idea.svg?v=79f9b4fa4a" alt="Idea Archaeology" width="49%">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/fr/dark/card-idea.svg?v=ab9a3410cd">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/fr/light/card-idea.svg?v=ab9a3410cd">
+    <img src="./assets/fr/dark/card-idea.svg?v=ab9a3410cd" alt="Idea Archaeology" width="49%">
   </picture>
 </p>
 
@@ -82,44 +82,44 @@ Automatisation, infrastructure, IA appliquée au développement : j'aime ce qui 
 ## 🧰 Stack
 
 <p align="center"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/fr/dark/stack.svg?v=79f9b4fa4a">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/fr/light/stack.svg?v=79f9b4fa4a">
-    <img src="./assets/fr/dark/stack.svg?v=79f9b4fa4a" alt="LANGAGES, FRAMEWORKS & OUTILS, INFRA & OPS" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/fr/dark/stack.svg?v=ab9a3410cd">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/fr/light/stack.svg?v=ab9a3410cd">
+    <img src="./assets/fr/dark/stack.svg?v=ab9a3410cd" alt="LANGAGES, FRAMEWORKS & OUTILS, INFRA & OPS" width="100%">
   </picture></p>
 
 ## 🧭 Parcours
 
 <p align="center"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/fr/dark/journey.svg?v=79f9b4fa4a">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/fr/light/journey.svg?v=79f9b4fa4a">
-    <img src="./assets/fr/dark/journey.svg?v=79f9b4fa4a" alt="🧭 Parcours" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/fr/dark/journey.svg?v=ab9a3410cd">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/fr/light/journey.svg?v=ab9a3410cd">
+    <img src="./assets/fr/dark/journey.svg?v=ab9a3410cd" alt="🧭 Parcours" width="100%">
   </picture></p>
 
 ## 🎓 Auto-apprentissage
 
 <p align="center"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/fr/dark/learning.svg?v=79f9b4fa4a">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/fr/light/learning.svg?v=79f9b4fa4a">
-    <img src="./assets/fr/dark/learning.svg?v=79f9b4fa4a" alt="ESPAÑOL · DUOLINGO" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/fr/dark/learning.svg?v=ab9a3410cd">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/fr/light/learning.svg?v=ab9a3410cd">
+    <img src="./assets/fr/dark/learning.svg?v=ab9a3410cd" alt="ESPAÑOL · DUOLINGO" width="100%">
   </picture></p>
 
 ## 📈 Activité
 
 <p align="center"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/fr/dark/streak.svg?v=79f9b4fa4a">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/fr/light/streak.svg?v=79f9b4fa4a">
-    <img src="./assets/fr/dark/streak.svg?v=79f9b4fa4a" alt="📈 Activité" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/fr/dark/streak.svg?v=ab9a3410cd">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/fr/light/streak.svg?v=ab9a3410cd">
+    <img src="./assets/fr/dark/streak.svg?v=ab9a3410cd" alt="📈 Activité" width="100%">
   </picture></p>
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/fr/dark/stats.svg?v=79f9b4fa4a">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/fr/light/stats.svg?v=79f9b4fa4a">
-    <img src="./assets/fr/dark/stats.svg?v=79f9b4fa4a" alt="GitHub stats" width="49%">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/fr/dark/stats.svg?v=ab9a3410cd">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/fr/light/stats.svg?v=ab9a3410cd">
+    <img src="./assets/fr/dark/stats.svg?v=ab9a3410cd" alt="GitHub stats" width="49%">
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/fr/dark/languages.svg?v=79f9b4fa4a">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/fr/light/languages.svg?v=79f9b4fa4a">
-    <img src="./assets/fr/dark/languages.svg?v=79f9b4fa4a" alt="Languages" width="49%">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/fr/dark/languages.svg?v=ab9a3410cd">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/fr/light/languages.svg?v=ab9a3410cd">
+    <img src="./assets/fr/dark/languages.svg?v=ab9a3410cd" alt="Languages" width="49%">
   </picture>
 </p>
 
