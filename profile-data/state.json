@@ -29,11 +29,11 @@
       },
       "homelab": {
         "created": "2026-09-30",
-        "pushed": "2026-12-17",
-        "commits": 117,
-        "merged": 33,
-        "closed": 8,
-        "bytes": 623274
+        "pushed": "2026-12-18",
+        "commits": 123,
+        "merged": 39,
+        "closed": 10,
+        "bytes": 1018855
       },
       "idea": {
         "created": "2026-10-08",
@@ -150,10 +150,10 @@
       "chiaf": {
         "created": "2026-10-15",
         "pushed": "2026-12-18",
-        "commits": 434,
-        "merged": 62,
+        "commits": 526,
+        "merged": 67,
         "closed": 21,
-        "bytes": 2136628
+        "bytes": 2622725
       },
       "planner": {
         "created": "2026-10-09",
@@ -167,9 +167,9 @@
     "stats": {
       "values": [
         "18",
-        "1,984",
-        "598",
-        "1,015",
+        "2,083",
+        "613",
+        "1,034",
         "24"
       ],
       "rankTop": 37,
@@ -185,47 +185,47 @@
       {
         "name": "Python",
         "color": "#3572A5",
-        "percent": 68.40611885776656
+        "percent": 68.62705492120229
       },
       {
         "name": "TypeScript",
         "color": "#3178c6",
-        "percent": 21.014521893863307
+        "percent": 19.850340857461266
       },
       {
         "name": "JavaScript",
         "color": "#f1e05a",
-        "percent": 4.129216606414083
+        "percent": 3.9004626194015373
+      },
+      {
+        "name": "PowerShell",
+        "color": "#012456",
+        "percent": 3.3379602844529352
       },
       {
         "name": "Svelte",
         "color": "#ff3e00",
-        "percent": 2.351455153579622
+        "percent": 2.2211871650156443
       },
       {
         "name": "HTML",
         "color": "#e34c26",
-        "percent": 2.183984451210083
-      },
-      {
-        "name": "PHP",
-        "color": "#4F5D95",
-        "percent": 1.9147030371663407
+        "percent": 2.0629941524663282
       }
     ],
     "streak": {
-      "total": 4044,
+      "total": 4191,
       "firstContribution": "2013-06",
-      "current": 12,
+      "current": 13,
       "currentStart": "2026-12-07",
-      "currentEnd": "2026-12-18",
+      "currentEnd": "2026-12-19",
       "longest": 39,
       "longestStart": "2026-09-21",
       "longestEnd": "2026-10-29"
     },
     "duolingo": {
-      "xp": 19554,
-      "streak": 174,
+      "xp": 19592,
+      "streak": 175,
       "streakStart": "2026-06-07",
       "since": "2024-01"
     }
