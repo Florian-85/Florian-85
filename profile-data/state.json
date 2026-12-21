@@ -216,16 +216,16 @@
     "streak": {
       "total": 4195,
       "firstContribution": "2013-06",
-      "current": 13,
-      "currentStart": "2026-12-07",
-      "currentEnd": "2026-12-19",
+      "current": 0,
+      "currentStart": "2026-12-20",
+      "currentEnd": "2026-12-20",
       "longest": 39,
       "longestStart": "2026-09-21",
       "longestEnd": "2026-10-29"
     },
     "duolingo": {
       "xp": 19592,
-      "streak": 176,
+      "streak": 177,
       "streakStart": "2026-06-07",
       "since": "2024-01"
     }
