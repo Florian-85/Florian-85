@@ -10,10 +10,10 @@
 <rect x="120" y="116" width="118" height="22" rx="11" fill="#DDD3FF" stroke="#7B3FE4"/><text x="179" y="131" text-anchor="middle" font-size="12" fill="#5B3FB0">GitHub Actions</text>
 <rect x="246" y="116" width="39" height="22" rx="11" fill="#DDD3FF" stroke="#7B3FE4"/><text x="265.5" y="131" text-anchor="middle" font-size="12" fill="#5B3FB0">SVG</text>
 <line x1="22" y1="154" x2="418" y2="154" stroke="#7B3FE4"/>
-<text x="22" y="175" font-size="12" fill="#5B3FB0">9 semaines d&#39;activité · 16 commits</text>
-<text x="22" y="194" font-size="12" fill="#5B3FB0">1 issue fermée · ≈ 4 k lignes</text>
+<text x="22" y="175" font-size="12" fill="#5B3FB0">9 semaines d&#39;activité · 23 commits</text>
+<text x="22" y="194" font-size="12" fill="#5B3FB0">6 issues fermées · ≈ 5 k lignes</text>
 <rect x="338" y="167" width="12" height="10" rx="2" fill="#D1128F"/>
-<rect x="354" y="167" width="12" height="10" rx="2" fill="#7B3FE4"/>
+<rect x="354" y="167" width="12" height="10" rx="2" fill="#D1128F"/>
 <rect x="370" y="167" width="12" height="10" rx="2" fill="#7B3FE4"/>
 <rect x="386" y="167" width="12" height="10" rx="2" fill="#7B3FE4"/>
 <rect x="402" y="167" width="12" height="10" rx="2" fill="#7B3FE4"/>
