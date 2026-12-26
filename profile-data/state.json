@@ -6,10 +6,10 @@
       "adk": {
         "created": "2026-09-16",
         "pushed": "2026-12-25",
-        "commits": 262,
-        "merged": 76,
-        "closed": 73,
-        "bytes": 1456276
+        "commits": 275,
+        "merged": 80,
+        "closed": 86,
+        "bytes": 1452985
       },
       "benchmark": {
         "created": "2026-10-07",
@@ -22,18 +22,18 @@
       "whitenoise": {
         "created": "2026-08-31",
         "pushed": "2026-12-25",
-        "commits": 851,
-        "merged": 175,
-        "closed": 137,
-        "bytes": 2519276
+        "commits": 852,
+        "merged": 176,
+        "closed": 138,
+        "bytes": 2522882
       },
       "homelab": {
         "created": "2026-09-30",
         "pushed": "2026-12-25",
-        "commits": 149,
-        "merged": 65,
-        "closed": 21,
-        "bytes": 1382085
+        "commits": 150,
+        "merged": 66,
+        "closed": 22,
+        "bytes": 1414438
       },
       "idea": {
         "created": "2026-10-08",
@@ -150,10 +150,10 @@
       "chiaf": {
         "created": "2026-10-15",
         "pushed": "2026-12-25",
-        "commits": 616,
-        "merged": 77,
-        "closed": 23,
-        "bytes": 2962705
+        "commits": 626,
+        "merged": 80,
+        "closed": 26,
+        "bytes": 2982972
       },
       "planner": {
         "created": "2026-10-09",
@@ -167,9 +167,9 @@
     "stats": {
       "values": [
         "18",
-        "2,312",
-        "718",
-        "1,199",
+        "2,410",
+        "747",
+        "1,244",
         "26"
       ],
       "rankTop": 36,
@@ -185,40 +185,40 @@
       {
         "name": "Python",
         "color": "#3572A5",
-        "percent": 68.77115752428602
+        "percent": 68.03263553944495
       },
       {
         "name": "TypeScript",
         "color": "#3178c6",
-        "percent": 18.370811898865604
+        "percent": 17.986776612150447
       },
       {
         "name": "JavaScript",
         "color": "#f1e05a",
-        "percent": 4.945718129634744
+        "percent": 6.006800683616739
       },
       {
         "name": "PowerShell",
         "color": "#012456",
-        "percent": 3.8554753438205127
+        "percent": 4.0017567976857285
       },
       {
         "name": "Svelte",
         "color": "#ff3e00",
-        "percent": 2.031236928746844
+        "percent": 1.988774643431851
       },
       {
         "name": "HTML",
         "color": "#e34c26",
-        "percent": 2.025600174646267
+        "percent": 1.9832557236702821
       }
     ],
     "streak": {
-      "total": 4800,
+      "total": 5001,
       "firstContribution": "2013-06",
-      "current": 4,
+      "current": 5,
       "currentStart": "2026-12-22",
-      "currentEnd": "2026-12-25",
+      "currentEnd": "2026-12-26",
       "longest": 39,
       "longestStart": "2026-09-21",
       "longestEnd": "2026-10-29"

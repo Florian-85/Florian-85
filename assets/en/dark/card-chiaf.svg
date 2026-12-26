@@ -10,8 +10,8 @@
 <rect x="91" y="116" width="61" height="22" rx="11" fill="#1E1245" stroke="#4B2FA0"/><text x="121.5" y="131" text-anchor="middle" font-size="12" fill="#B9A6E8">SQLite</text>
 <rect x="160" y="116" width="39" height="22" rx="11" fill="#1E1245" stroke="#4B2FA0"/><text x="179.5" y="131" text-anchor="middle" font-size="12" fill="#B9A6E8">CLI</text>
 <line x1="22" y1="154" x2="418" y2="154" stroke="#4B2FA0"/>
-<text x="22" y="175" font-size="12" fill="#B9A6E8">10 weeks of activity · 616 commits</text>
-<text x="22" y="194" font-size="12" fill="#B9A6E8">23 issues closed · ≈ 74 k lines</text>
+<text x="22" y="175" font-size="12" fill="#B9A6E8">10 weeks of activity · 626 commits</text>
+<text x="22" y="194" font-size="12" fill="#B9A6E8">26 issues closed · ≈ 75 k lines</text>
 <rect x="338" y="167" width="12" height="10" rx="2" fill="#FF4FD8"/>
 <rect x="354" y="167" width="12" height="10" rx="2" fill="#FF4FD8"/>
 <rect x="370" y="167" width="12" height="10" rx="2" fill="#FF4FD8"/>
