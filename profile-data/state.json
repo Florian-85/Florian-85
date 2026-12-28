@@ -6,18 +6,18 @@
       "adk": {
         "created": "2026-09-16",
         "pushed": "2026-12-27",
-        "commits": 280,
-        "merged": 81,
-        "closed": 87,
-        "bytes": 1471907
+        "commits": 292,
+        "merged": 84,
+        "closed": 90,
+        "bytes": 1495549
       },
       "benchmark": {
         "created": "2026-10-07",
-        "pushed": "2026-12-26",
-        "commits": 74,
-        "merged": 39,
+        "pushed": "2026-12-27",
+        "commits": 76,
+        "merged": 41,
         "closed": 21,
-        "bytes": 890215
+        "bytes": 939988
       },
       "whitenoise": {
         "created": "2026-08-31",
@@ -30,10 +30,10 @@
       "homelab": {
         "created": "2026-09-30",
         "pushed": "2026-12-27",
-        "commits": 155,
-        "merged": 71,
-        "closed": 23,
-        "bytes": 1516258
+        "commits": 156,
+        "merged": 72,
+        "closed": 24,
+        "bytes": 1527009
       },
       "idea": {
         "created": "2026-10-08",
@@ -69,11 +69,11 @@
       },
       "fakegame": {
         "created": "2026-10-18",
-        "pushed": "2026-12-24",
-        "commits": 54,
-        "merged": 17,
-        "closed": 18,
-        "bytes": 114748
+        "pushed": "2026-12-27",
+        "commits": 78,
+        "merged": 24,
+        "closed": 29,
+        "bytes": 192909
       },
       "tradesignal": {
         "created": "2026-02-12",
@@ -141,19 +141,19 @@
       },
       "reponavis": {
         "created": "2026-10-09",
-        "pushed": "2026-12-24",
-        "commits": 171,
-        "merged": 96,
-        "closed": 60,
-        "bytes": 2862299
+        "pushed": "2026-12-27",
+        "commits": 173,
+        "merged": 98,
+        "closed": 62,
+        "bytes": 2953098
       },
       "chiaf": {
         "created": "2026-10-15",
         "pushed": "2026-12-27",
-        "commits": 632,
-        "merged": 81,
-        "closed": 27,
-        "bytes": 2982972
+        "commits": 641,
+        "merged": 84,
+        "closed": 31,
+        "bytes": 3006413
       },
       "planner": {
         "created": "2026-10-09",
@@ -167,9 +167,9 @@
     "stats": {
       "values": [
         "18",
-        "2,489",
-        "784",
-        "1,306",
+        "2,579",
+        "817",
+        "1,350",
         "26"
       ],
       "rankTop": 36,
@@ -185,47 +185,47 @@
       {
         "name": "Python",
         "color": "#3572A5",
-        "percent": 67.73988731478843
+        "percent": 67.08089404153313
       },
       {
         "name": "TypeScript",
         "color": "#3178c6",
-        "percent": 17.432578530408076
+        "percent": 17.418038518239822
       },
       {
         "name": "JavaScript",
         "color": "#f1e05a",
-        "percent": 6.691815210063604
+        "percent": 7.470496460413665
       },
       {
         "name": "PowerShell",
         "color": "#012456",
-        "percent": 3.893477343780425
+        "percent": 3.7523145666077395
       },
       {
         "name": "PHP",
         "color": "#4F5D95",
-        "percent": 2.2959447039248704
+        "percent": 2.212853076823666
       },
       {
-        "name": "HTML",
-        "color": "#e34c26",
-        "percent": 1.9462968970345829
+        "name": "Svelte",
+        "color": "#ff3e00",
+        "percent": 2.0654033363819773
       }
     ],
     "streak": {
-      "total": 5215,
+      "total": 5415,
       "firstContribution": "2013-06",
-      "current": 6,
+      "current": 7,
       "currentStart": "2026-12-22",
-      "currentEnd": "2026-12-27",
+      "currentEnd": "2026-12-28",
       "longest": 39,
       "longestStart": "2026-09-21",
       "longestEnd": "2026-10-29"
     },
     "duolingo": {
       "xp": 19592,
-      "streak": 180,
+      "streak": 181,
       "streakStart": "2026-06-07",
       "since": "2024-01"
     }
