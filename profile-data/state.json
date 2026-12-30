@@ -13,11 +13,11 @@
       },
       "benchmark": {
         "created": "2026-10-07",
-        "pushed": "2026-12-29",
-        "commits": 81,
-        "merged": 46,
-        "closed": 21,
-        "bytes": 1065477
+        "pushed": "2026-12-30",
+        "commits": 88,
+        "merged": 53,
+        "closed": 24,
+        "bytes": 2906941
       },
       "whitenoise": {
         "created": "2026-08-31",
@@ -29,11 +29,11 @@
       },
       "homelab": {
         "created": "2026-09-30",
-        "pushed": "2026-12-27",
-        "commits": 156,
-        "merged": 72,
-        "closed": 24,
-        "bytes": 1527009
+        "pushed": "2026-12-30",
+        "commits": 167,
+        "merged": 83,
+        "closed": 34,
+        "bytes": 1666397
       },
       "idea": {
         "created": "2026-10-08",
@@ -69,11 +69,11 @@
       },
       "fakegame": {
         "created": "2026-10-18",
-        "pushed": "2026-12-27",
-        "commits": 78,
-        "merged": 24,
-        "closed": 29,
-        "bytes": 192909
+        "pushed": "2026-12-29",
+        "commits": 93,
+        "merged": 29,
+        "closed": 34,
+        "bytes": 275522
       },
       "tradesignal": {
         "created": "2026-02-12",
@@ -149,11 +149,11 @@
       },
       "chiaf": {
         "created": "2026-10-15",
-        "pushed": "2026-12-28",
-        "commits": 650,
-        "merged": 86,
-        "closed": 33,
-        "bytes": 3051035
+        "pushed": "2026-12-29",
+        "commits": 653,
+        "merged": 87,
+        "closed": 34,
+        "bytes": 3074967
       },
       "planner": {
         "created": "2026-10-09",
@@ -167,12 +167,12 @@
     "stats": {
       "values": [
         "18",
-        "2,636",
-        "837",
-        "1,386",
-        "26"
+        "2,740",
+        "881",
+        "1,456",
+        "28"
       ],
-      "rankTop": 36,
+      "rankTop": 35,
       "icons": [
         "M8 .25a.75.75 0 0 1 .673.418l1.882 3.815 4.21.612a.75.75 0 0 1 .416 1.279l-3.046 2.97.719 4.192a.751.751 0 0 1-1.088.791L8 12.347l-3.766 1.98a.75.75 0 0 1-1.088-.79l.72-4.194L.818 6.374a.75.75 0 0 1 .416-1.28l4.21-.611L7.327.668A.75.75 0 0 1 8 .25Z",
         "M11.93 8.5a4.002 4.002 0 0 1-7.86 0H.75a.75.75 0 0 1 0-1.5h3.32a4.002 4.002 0 0 1 7.86 0h3.32a.75.75 0 0 1 0 1.5Zm-1.43-.75a2.5 2.5 0 1 0-5 0 2.5 2.5 0 0 0 5 0Z",
@@ -183,49 +183,49 @@
     },
     "languages": [
       {
-        "name": "Python",
-        "color": "#3572A5",
-        "percent": 67.41914944702573
-      },
-      {
-        "name": "TypeScript",
-        "color": "#3178c6",
-        "percent": 17.099036903832747
+        "name": "PHP",
+        "color": "#4F5D95",
+        "percent": 65.5313080723336
       },
       {
         "name": "JavaScript",
         "color": "#f1e05a",
-        "percent": 7.333678504201273
+        "percent": 13.80424142403285
       },
       {
-        "name": "PowerShell",
-        "color": "#012456",
-        "percent": 3.6835930281143217
+        "name": "Python",
+        "color": "#3572A5",
+        "percent": 12.461742481892404
       },
       {
-        "name": "PHP",
-        "color": "#4F5D95",
-        "percent": 2.43696548509946
+        "name": "CSS",
+        "color": "#663399",
+        "percent": 4.622191282447583
       },
       {
-        "name": "Svelte",
-        "color": "#ff3e00",
-        "percent": 2.0275766317264754
+        "name": "TypeScript",
+        "color": "#3178c6",
+        "percent": 2.6743881941116854
+      },
+      {
+        "name": "HTML",
+        "color": "#e34c26",
+        "percent": 0.906128545181871
       }
     ],
     "streak": {
-      "total": 5547,
+      "total": 5812,
       "firstContribution": "2013-06",
-      "current": 8,
+      "current": 9,
       "currentStart": "2026-12-22",
-      "currentEnd": "2026-12-29",
+      "currentEnd": "2026-12-30",
       "longest": 39,
       "longestStart": "2026-09-21",
       "longestEnd": "2026-10-29"
     },
     "duolingo": {
       "xp": 19592,
-      "streak": 181,
+      "streak": 182,
       "streakStart": "2026-06-07",
       "since": "2024-01"
     }
